@@ -1,0 +1,20 @@
+.context-header {
+    margin-bottom: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.context-header__title {
+    font-size: 32px;
+    font-weight: 400;
+    /* Let the serif font do the work */
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+}
+
+.context-header__description {
+    font-size: 16px;
+    color: #555;
+    max-width: 600px;
+}

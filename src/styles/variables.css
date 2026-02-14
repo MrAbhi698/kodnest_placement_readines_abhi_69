@@ -1,0 +1,26 @@
+:root {
+  /* Color System */
+  --bg-primary: #F7F6F3;
+  --text-primary: #111111;
+  --color-accent: #8B0000;
+  --color-success: #2E5C38; /* Muted Green */
+  --color-warning: #B45309; /* Muted Amber */
+  --color-border: #E5E5E5;
+  --color-surface: #FFFFFF;
+
+  /* Typography */
+  --font-heading: 'Times New Roman', serif; /* Fallback for now, can import a better one later */
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Spacing System */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* Borders */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
